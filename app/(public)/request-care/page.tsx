@@ -17,7 +17,7 @@ export default function RequestCarePage() {
   return (
     <>
       <PageBanner id="request-care-heading" eyebrow="REQUEST CARE">Care begins with<br />understanding.</PageBanner>
-      <section aria-labelledby="start-assessment-heading" className="mx-auto max-w-4xl pb-12 text-center">
+      <section aria-labelledby="start-assessment-heading" className="mx-auto max-w-4xl px-6 pb-12 text-center">
         <h2 id="start-assessment-heading" className="text-2xl font-semibold tracking-tight text-foreground sm:text-3xl">Tell us what care looks like for you.</h2>
         <p className="mx-auto mt-5 max-w-2xl text-base leading-relaxed text-muted-foreground">Our five-step assessment helps you describe the person who needs care, their daily living and health needs, and a preferred schedule. You can review and edit everything before finishing.</p>
         <ul className="mt-10 grid gap-8 border-y border-border py-8 text-left sm:grid-cols-3">

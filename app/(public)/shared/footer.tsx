@@ -5,11 +5,17 @@ import BrandLogo from "./brand-logo";
 const companyLinks = [
   { label: "About", href: "/about" },
   { label: "Services", href: "/services" },
+  { label: "Community Outreach", href: "/community-outreach" },
   { label: "Contact", href: "/contact" },
   { label: "Request Care", href: "/request-care" },
 ];
 
-const services = ["Home Care", "Nursing", "Physiotherapy", "Live-in Care"];
+const services = [
+  { label: "Nurse Home Visits", href: "/services#nurse-home-visits" },
+  { label: "Caregiver Visits", href: "/services#caregiver-visits" },
+  { label: "Physiotherapy", href: "/services#physiotherapy" },
+  { label: "Live-in Care", href: "/services#live-in-care" },
+];
 const contactLinks = [
   { label: "admin@imlcare.com", icon: Mail, href: "mailto:admin@imlcare.com" },
   { label: "WhatsApp", icon: MessageCircle, href: "https://wa.me/2348113677288" },
@@ -42,7 +48,7 @@ export default function Footer() {
           <nav aria-labelledby="footer-services">
             <h2 id="footer-services" className="mb-5 text-xs font-semibold tracking-[0.16em] text-white">SERVICES</h2>
             <ul className="space-y-3">
-              {services.map((service) => <li key={service}><Link href="/services" className={linkClassName}>{service}</Link></li>)}
+              {services.map(({ label, href }) => <li key={label}><Link href={href} className={linkClassName}>{label}</Link></li>)}
             </ul>
           </nav>
 

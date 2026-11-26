@@ -21,6 +21,7 @@ const links = [
   { href: "/", label: "Home" },
   { href: "/about", label: "About" },
   { href: "/services", label: "Services" },
+  { href: "/community-outreach", label: "Outreach" },
   { href: "/contact", label: "Contact" },
 ];
 
@@ -56,7 +57,7 @@ export default function Header() {
               href={href}
               aria-current={pathname === href ? "page" : undefined}
               className={cn(
-                "header-nav-link rounded-sm text-[1rem] font-medium transition-colors hover:text-primary focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-ring",
+                "header-nav-link whitespace-nowrap rounded-sm text-[1rem] font-medium transition-colors hover:text-primary focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-ring",
                 pathname === href ? "font-bold text-primary" : "text-muted-foreground",
               )}
             >

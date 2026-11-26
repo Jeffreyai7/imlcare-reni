@@ -34,6 +34,7 @@ export default function HomepageHero() {
               sizes="(min-width: 1152px) 1152px, 100vw"
               preload={index === 0}
               loading={index === 0 ? undefined : "eager"}
+              fetchPriority={index === 0 ? undefined : "low"}
               className="object-cover object-[65%_center]"
             />
           </div>
@@ -58,10 +59,11 @@ export default function HomepageHero() {
             <br className="hidden sm:block" /> feel at home.
           </h1>
           <p className="mt-6 max-w-[30ch] text-base leading-[1.75] sm:max-w-lg sm:leading-relaxed text-white/90 sm:text-lg">
-            Nursing, everyday support and rehabilitation, brought to you with care.
+            Nursing, everyday support and rehabilitation, brought to you with
+            care.
           </p>
           <div className="mt-9 flex max-w-sm flex-col gap-4 sm:mt-8 sm:max-w-none sm:flex-row">
-            <Link
+            {/* <Link
               href="/request-care"
               className={cn(
                 buttonVariants({ variant: "emphasis" }),
@@ -69,7 +71,7 @@ export default function HomepageHero() {
               )}
             >
               Request Care
-            </Link>
+            </Link> */}
             <Link
               href="/services"
               className={cn(
@@ -77,7 +79,7 @@ export default function HomepageHero() {
                 "h-12 gap-3 rounded-xl border-primary/20 bg-card px-6 text-primary [--button-bg:var(--card)] [--button-fg:var(--primary)]",
               )}
             >
-              Explore Services
+              Our Services
               <ArrowRight className="size-4" aria-hidden="true" />
             </Link>
           </div>
@@ -90,7 +92,10 @@ export default function HomepageHero() {
                 key={benefit}
                 className="flex items-center gap-2 text-xs font-medium text-white/90"
               >
-                <span aria-hidden="true" className="size-1.5 shrink-0 rounded-full bg-white" />
+                <span
+                  aria-hidden="true"
+                  className="size-1.5 shrink-0 rounded-full bg-white"
+                />
                 {benefit}
               </li>
             ))}

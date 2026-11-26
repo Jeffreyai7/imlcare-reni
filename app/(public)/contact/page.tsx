@@ -24,7 +24,8 @@ export default function ContactPage() {
         We&apos;re here to help.
       </PageBanner>
 
-      <div className="mx-auto w-full max-w-5xl flex-1 px-6 py-12 has-[section[aria-labelledby=hero-heading]]:py-0 mx-auto grid overflow-hidden rounded-2xl border border-border bg-card text-card-foreground lg:grid-cols-[0.85fr_1.15fr]">
+      <div className="mx-auto w-full max-w-5xl px-6">
+      <div className="grid overflow-hidden rounded-2xl border border-border bg-card text-card-foreground lg:grid-cols-[0.85fr_1.15fr]">
         <section
           aria-labelledby="get-in-touch-heading"
           className="bg-surface-purple p-6 sm:p-10 lg:p-12"
@@ -115,10 +116,11 @@ export default function ContactPage() {
           <ContactForm />
         </section>
       </div>
+      </div>
 
       <section
         aria-labelledby="contact-care-heading"
-        className="py-12 text-center sm:py-16"
+        className="px-6 py-12 text-center sm:py-16"
       >
         <h2
           id="contact-care-heading"

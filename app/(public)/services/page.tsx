@@ -32,7 +32,7 @@ const homeServices = [
     support: [
       "Wound dressing",
       "Health management",
-      "Recovery support",
+      "Routine Vital Check",
       "Post-surgical care",
     ],
   },
@@ -56,7 +56,7 @@ const homeServices = [
     description:
       "Personalised rehabilitation support focused on movement, recovery and greater confidence in everyday activities.",
     image: "/legphysio.avif",
-    alt: "Healthy foods, exercise equipment and health monitoring tools",
+    alt: "A physiotherapist supporting a patient's foot during an ankle mobility exercise",
     support: [
       "Mobility assessment",
       "Guided exercises",
@@ -70,7 +70,7 @@ const homeServices = [
     description:
       "Support throughout hospital visits, with a caring professional by your side for appointments and the journey through care.",
     image: "/escortwheel.jpg",
-    alt: "A stethoscope resting on an open medical reference book",
+    alt: "Healthcare staff escorting patients in wheelchairs along a hospital corridor",
     support: [
       "Appointment accompaniment",
       "Mobility assistance",
@@ -131,7 +131,8 @@ const organizationServices = [
     title: "Community Outreach",
     icon: Users,
     description:
-      "Bringing healthcare awareness and support closer to the communities that need them.",
+      "Free check-ups, health coverage, medication and glasses for over 500 people through our Impact Lives outreaches.",
+    href: "/community-outreach",
   },
 ];
 

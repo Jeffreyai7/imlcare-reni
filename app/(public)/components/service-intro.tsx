@@ -29,7 +29,7 @@ const featuredServices = [
     title: "Physiotherapy",
     description: "Rehabilitation and mobility.",
     image: "/legphysio.avif",
-    alt: "Healthy foods, exercise equipment and health monitoring tools",
+    alt: "A physiotherapist supporting a patient's foot during an ankle mobility exercise",
   },
 ];
 
@@ -38,7 +38,7 @@ const additionalServices = [
     title: "Hospital Escort Services",
     description: "Support for hospital visits.",
     image: "/escortwheel.jpg",
-    alt: "A stethoscope resting on an open medical reference book",
+    alt: "Healthcare staff escorting patients in wheelchairs along a hospital corridor",
   },
   {
     title: "Lab Sample Collection",
@@ -58,7 +58,7 @@ const organizationServices = [
   { title: "Healthcare Education", icon: BookOpen },
   { title: "Organizational Wellness", icon: Building2 },
   { title: "Health Checks", icon: HeartPulse },
-  { title: "Community Outreach", icon: Users },
+  { title: "Community Outreach", icon: Users, href: "/community-outreach" },
 ];
 
 const services = [...featuredServices, ...additionalServices];
@@ -191,19 +191,37 @@ export default function ServiceIntro() {
             </Link>
           </div>
           <ul className="grid gap-4 sm:grid-cols-2">
-            {organizationServices.map(({ title, icon: Icon }) => (
-              <li
-                key={title}
-                className="rounded-2xl border border-white/15 bg-white/5 p-5"
-              >
-                <Icon
-                  className="mb-4 size-6 text-purple-200"
-                  strokeWidth={1.5}
-                  aria-hidden="true"
-                />
-                <p className="text-sm font-medium text-white">{title}</p>
-              </li>
-            ))}
+            {organizationServices.map(({ title, icon: Icon, href }) => {
+              const content = (
+                <>
+                  <Icon
+                    className="mb-4 size-6 text-purple-200"
+                    strokeWidth={1.5}
+                    aria-hidden="true"
+                  />
+                  <p className="flex items-center justify-between gap-2 text-sm font-medium text-white">
+                    {title}
+                    {href && <ArrowRight className="size-4" aria-hidden="true" />}
+                  </p>
+                </>
+              );
+              return (
+                <li key={title}>
+                  {href ? (
+                    <Link
+                      href={href}
+                      className="block h-full rounded-2xl border border-white/15 bg-white/5 p-5 transition-colors hover:bg-white/10 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-purple-200"
+                    >
+                      {content}
+                    </Link>
+                  ) : (
+                    <div className="h-full rounded-2xl border border-white/15 bg-white/5 p-5">
+                      {content}
+                    </div>
+                  )}
+                </li>
+              );
+            })}
           </ul>
         </div>
       </section>

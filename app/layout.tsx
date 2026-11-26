@@ -20,9 +20,22 @@ const allura = Allura({
   display: "swap",
 });
 
+const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "https://imlcare.com";
+const siteDescription =
+  "Professional home healthcare in Lagos and Ogun State: nurse home visits, caregivers, physiotherapy, hospital escorts, lab sample collection and live-in care.";
+
 export const metadata: Metadata = {
-  title: "Impact Lives Care",
-  description: "Care and support from Impact Lives Care.",
+  metadataBase: new URL(siteUrl),
+  title: "Impact Lives Care | Home Healthcare in Lagos & Ogun State",
+  description: siteDescription,
+  openGraph: {
+    type: "website",
+    siteName: "Impact Lives Care",
+    locale: "en_NG",
+    title: "Impact Lives Care | Home Healthcare in Lagos & Ogun State",
+    description: siteDescription,
+    images: [{ url: "/imlcare.jpeg", alt: "Impact Lives Care" }],
+  },
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
